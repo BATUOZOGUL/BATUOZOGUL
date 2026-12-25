@@ -1,35 +1,29 @@
 # Batu Ozogul
 
-I build software that connects data, people and everyday business operations.
+I build software for the people who sell, service and account for motorcycles.
 
-I am an ERP developer at ARN Motors in the Netherlands, where I design and build modules for inventory, accounting records and workshop parts. In 2026 I graduated from Maastricht University with a Bachelor's degree in Data Science and Artificial Intelligence.
+I am an ERP developer at ARN Motors in the Netherlands, where I work with dealership staff to connect inventory, invoices and workshop records. In 2026 I graduated from Maastricht University with a Bachelor's degree in Data Science and Artificial Intelligence.
 
-## Projects you can run
+## Three places to start
 
-| Project | What it is | Built with |
-| --- | --- | --- |
-| [payout-ledger](https://github.com/BATUOZOGUL/payout-ledger) | Matches bank and card payments to invoices, and keeps the books right when requests repeat, collide or stop halfway | Python, PostgreSQL, React |
-| [portfolio](https://github.com/BATUOZOGUL/portfolio) | My website, with demonstrations of an ERP system, document review, payment matching and parts planning | TypeScript, Next.js |
-| [privileged-information](https://github.com/BATUOZOGUL/privileged-information) | The experiments of my bachelor's thesis: training a model with data that is missing when it is used | Python, scikit-learn, XGBoost |
-| [face-lock-hud](https://github.com/BATUOZOGUL/face-lock-hud) | Finds and tracks several faces in a webcam picture, entirely in the browser | TypeScript, React, MediaPipe |
-| [task-assistant](https://github.com/BATUOZOGUL/task-assistant) | A Windows reminder app that does not let go until a task is done | C#, WPF |
+**[payout-ledger](https://github.com/BATUOZOGUL/payout-ledger)** answers one question: what happens to the books when two people use the same payment, a request repeats or the program is killed halfway? I caused those accidents on purpose, 640 times in total. A program written the usual way ended with wrong books in 622 rounds, the ledger in none. *Python, PostgreSQL, React*
 
-## What I work on
+**[portfolio](https://github.com/BATUOZOGUL/portfolio)** is my website, made of small applications instead of screenshots: a dealership ERP, invoice review, payment matching and a parts planner that simulates the shelf week by week. *TypeScript, Next.js*
 
-- **Dealership ERP** (professional): inventory, accounting records and workshop parts in one connected system
-- **Document processing** (professional): reading business documents with Azure Document Intelligence and automating workflows with n8n
-- **Mobility data** (internship at Sustainably.io): fuel consumption and CO₂ emissions in driving data
+**[privileged-information](https://github.com/BATUOZOGUL/privileged-information)** holds the experiments of my bachelor's thesis. Can a model learn from information that is missing when it is used? It helped for truck failures and made no real difference for game outcomes. *Python, scikit-learn, XGBoost*
 
-The code of my professional work belongs to my employer and is not published here. The demonstrations on my website use invented data.
+Smaller projects: [face-lock-hud](https://github.com/BATUOZOGUL/face-lock-hud) tracks faces in a webcam picture inside the browser, and [task-assistant](https://github.com/BATUOZOGUL/task-assistant) is a Windows reminder app in C#.
 
-## Tools
+## Where I used what
 
 | Used in | Tools |
 | --- | --- |
-| Professional work | TypeScript, React, Next.js, PostgreSQL, Supabase, REST APIs, Azure Document Intelligence, n8n, AWS |
-| Internship | C# |
+| Work at ARN Motors | TypeScript, React, Next.js, PostgreSQL, Supabase, REST APIs, Azure Document Intelligence, n8n, AWS |
+| Internships | C# at DEKA, analysis of driving data at Sustainably.io |
 | Own projects | TypeScript, Python, C#, PostgreSQL, FastAPI, React, Docker, GitHub Actions |
 | University | Python, R, MATLAB, Java, Prolog |
+
+The code of my professional work belongs to my employer and is not published here. The demonstrations on my website use invented data.
 
 ## Contact
 
