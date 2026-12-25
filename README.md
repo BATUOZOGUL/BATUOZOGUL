@@ -10,7 +10,6 @@ I am an ERP developer at ARN Motors in the Netherlands, where I design and build
 | --- | --- | --- |
 | [portfolio](https://github.com/BATUOZOGUL/portfolio) | My website, with demonstrations of an ERP system, document review, payment matching and parts planning | TypeScript, Next.js |
 | [privileged-information](https://github.com/BATUOZOGUL/privileged-information) | The experiments of my bachelor's thesis: training a model with data that is missing when it is used | Python, scikit-learn, XGBoost |
-| [call-dashboard](https://github.com/BATUOZOGUL/call-dashboard) | A dashboard for a call centre with voice agents, with simulated calls | Python, FastAPI, Next.js |
 | [face-lock-hud](https://github.com/BATUOZOGUL/face-lock-hud) | Finds and tracks several faces in a webcam picture, entirely in the browser | TypeScript, React, MediaPipe |
 | [task-assistant](https://github.com/BATUOZOGUL/task-assistant) | A Windows reminder app that does not let go until a task is done | C#, WPF |
 
