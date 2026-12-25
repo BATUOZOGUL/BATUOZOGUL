@@ -8,6 +8,7 @@ I am an ERP developer at ARN Motors in the Netherlands, where I design and build
 
 | Project | What it is | Built with |
 | --- | --- | --- |
+| [payout-ledger](https://github.com/BATUOZOGUL/payout-ledger) | Matches bank and card payments to invoices, and keeps the books right when requests repeat, collide or stop halfway | Python, PostgreSQL, React |
 | [portfolio](https://github.com/BATUOZOGUL/portfolio) | My website, with demonstrations of an ERP system, document review, payment matching and parts planning | TypeScript, Next.js |
 | [privileged-information](https://github.com/BATUOZOGUL/privileged-information) | The experiments of my bachelor's thesis: training a model with data that is missing when it is used | Python, scikit-learn, XGBoost |
 | [face-lock-hud](https://github.com/BATUOZOGUL/face-lock-hud) | Finds and tracks several faces in a webcam picture, entirely in the browser | TypeScript, React, MediaPipe |
@@ -27,7 +28,7 @@ The code of my professional work belongs to my employer and is not published her
 | --- | --- |
 | Professional work | TypeScript, React, Next.js, PostgreSQL, Supabase, REST APIs, Azure Document Intelligence, n8n, AWS |
 | Internship | C# |
-| Own projects | TypeScript, Python, C#, FastAPI, SQLite, Docker, GitHub Actions |
+| Own projects | TypeScript, Python, C#, PostgreSQL, FastAPI, React, Docker, GitHub Actions |
 | University | Python, R, MATLAB, Java, Prolog |
 
 ## Contact
